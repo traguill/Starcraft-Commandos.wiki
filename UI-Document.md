@@ -1,0 +1,1 @@
+Should include all menus and hud, from technical and art point of view
