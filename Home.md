@@ -1,7 +1,8 @@
 #  Starcraft
  Short description + screenshot  
  Students involved  
- Index  
+ Index 
+[GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
 
 ###  General analysis
 ­  Genre, similar games, market positioning.
