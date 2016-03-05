@@ -1,0 +1,3 @@
+Genre, similar games, market positioning.  
+­Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.  
+History of the game: Original creators, versions, date of release, hardware, etc  
