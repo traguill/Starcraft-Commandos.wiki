@@ -2,15 +2,11 @@
  Short description + screenshot  
  Students involved  
  Index 
-[GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
-
-###  General analysis
-­  Genre, similar games, market positioning.
-­  Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
-­  History of the game: Original creators, versions, date of release, hardware, etc.
-
-###GDD
-Game pillars, narrative structure, controls and gameplay features
-
-###UI document
-Should include all menus and hud, from technical and art point of view
+* [General Analysis](https://github.com/traguill/Starcraft/wiki/Analysis)
+* [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [UI Document](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [Audio Bible](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [Art Bible](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [Tech Document](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [QA Plan](https://github.com/traguill/Starcraft/wiki/GDD) 
+* [Production Plan](https://github.com/traguill/Starcraft/wiki/GDD) 
