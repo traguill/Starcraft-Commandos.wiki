@@ -1,1 +1,22 @@
-Should include all menus and hud, from technical and art point of view
+####  Short description of the content
+The UI document collects all the information related to the menus and hud of the game Starcraft Commandos, wether it's from an artistic or a technical point of view.
+
+####  Getting into our project
+We think all information should be showed to the player in the clearest way possible. That includes making changes to the original one and adding features we felt were missing.  
+
+To do that we need to know what we're talking about:
+
+Starcraft in-game UI consists, basically, in an information bar at the bottom of the window, where is showed all the information. There's also, in the upper right corner, a label with all the information related to resources. As in this mod  there's no building mechanics, this will be deleted.
+
+####  Main Menu 
+We'll keep the original Main Menu and the ID user register. The rest is going to be deleted, as we don't need it. 
+
+####  In-game UI breakdown   
+In order to understand SC UI, we need to break it into smaller modules. This is the result:  
+Minimap   
+Selected Entity Info Panel + Portrait   
+Pause Menu   
+Command Panel   
+   
+   
+  >  (All images are missing and so do the UMLs. I intend to link the elements of the UI to another wiki pages in order to extend the info.)
