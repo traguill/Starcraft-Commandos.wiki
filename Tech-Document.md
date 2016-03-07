@@ -27,3 +27,9 @@ Recomended system requirements:
 * **RAM**: 4 GB
 * **OS**: Windows 7 / Windows 8 / Windows 10 64-bit (latest service pack)
 * **Video Card**: NVIDIA GeForce GTX 650 or AMD Radeon HD 7790 or better
+
+### Branching policy
+
+* Branches will be created only when the task involves coding in several files
+* Members will inform of the creation of a branch
+* Merges will be informed to all team before done
