@@ -14,7 +14,7 @@
 * [Siege Tank](https://github.com/traguill/Starcraft/wiki/Siege-Tank)
 * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
 * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
-* [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)
+* [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)  
 ## Structures
 * [Command Center](https://github.com/traguill/Starcraft/wiki/Command-Center)
 * [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
