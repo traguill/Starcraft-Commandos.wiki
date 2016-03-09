@@ -6,7 +6,7 @@
 * x1 [Medic](https://github.com/traguill/Starcraft/wiki/Medic)
 * x1 [Observer](https://github.com/traguill/Starcraft/wiki/Observer)
 * x1 [Engineer](https://github.com/traguill/Starcraft/wiki/Engineer)
-[Quantradyne APOD-33] (http://starcraft.wikia.com/wiki/Quantradyne_APOD-33_dropship) Dropship is the ship that takes you home after the mission.
+* x1 [Quantradyne APOD-33] (http://starcraft.wikia.com/wiki/Quantradyne_APOD-33_dropship) Dropship is the ship that takes you home after the mission.
 
 # Enemy
 ## Units
