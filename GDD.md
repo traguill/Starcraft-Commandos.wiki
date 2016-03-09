@@ -37,11 +37,11 @@ Armor: 1
 [Wiki](http://starcraft.wikia.com/wiki/Medic)  
 
 ## Observer
-Vision: 11
-Speed: 3.35
-HP: 40
-Shields: 20
-Armor: 0
+Vision: 11  
+Speed: 3.35  
+HP: 40  
+Shields: 20  
+Armor: 0  
 [Wiki](http://starcraft.wikia.com/wiki/Observer)
 
 ## Engenieer
