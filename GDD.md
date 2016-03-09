@@ -1,62 +1,25 @@
-# Units
+# Friendly
+## Units
+* x4 [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
+* x1 [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
+* x2 [Ghost](https://github.com/traguill/Starcraft/wiki/Ghost)
+* x1 [Medic](https://github.com/traguill/Starcraft/wiki/Medic)
+* x1 [Observer](https://github.com/traguill/Starcraft/wiki/Observer)
+* x1 [Engineer](https://github.com/traguill/Starcraft/wiki/Engineer)
+[Quantradyne APOD-33] (http://starcraft.wikia.com/wiki/Quantradyne_APOD-33_dropship) Dropship is the ship that takes you home after the mission.
 
-## Marine
-Vision: 7  
-Speed: 4  
-HP: 40  
-Armor: 0  
-Damage: 6 (ground and air)  
-Range: 1  
-[Wiki](http://starcraft.wikia.com/wiki/Marine_(StarCraft))  
-
-## Firebat
-Vision: 7  
-Speed: 4  
-HP: 50  
-Armor: 1  
-Damage: 8 (ground, x2 to structures)  
-Range: 2  
-[Wiki](http://starcraft.wikia.com/wiki/Firebat)  
-
-## Ghost  
-Vision: 11  
-Energy: 200  
-Speed: 4  
-HP: 45  
-Armor: 0  
-Damage: 10 (ground and air)  
-Range: 7  
-[Wiki](http://starcraft.wikia.com/wiki/Ghost_(StarCraft))
-
-## Medic
-Vision: 9  
-Energy: 200  
-Speed: 4  
-HP: 60  
-Armor: 1  
-[Wiki](http://starcraft.wikia.com/wiki/Medic)  
-
-## Observer
-Vision: 11  
-Speed: 3.35  
-HP: 40  
-Shields: 20  
-Armor: 0  
-[Wiki](http://starcraft.wikia.com/wiki/Observer)
-
-## Engenieer
-Vision: 7  
-Speed: 4  
-HP: 40  
-Armor: 1  
-Damage: 6 (ground and air)  
-Range: 2  
-
-## Goliath
-## Siege Tank  
-Type: Mechanic Defense  
-Vision: 10  
-Speed: 4  
-HP: 150  
-Armor: 1  
-[Wiki](http://starcraft.wikia.com/wiki/Siege_tank_(StarCraft))
+# Enemy
+## Units
+* [Goliath](https://github.com/traguill/Starcraft/wiki/Goliath)
+* [Siege Tank](https://github.com/traguill/Starcraft/wiki/Siege-Tank)
+* [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
+* [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
+* [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)
+## Structures
+* [Command Center](https://github.com/traguill/Starcraft/wiki/Command-Center)
+* [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
+* [Missile Turret](https://github.com/traguill/Starcraft/wiki/Missile-Turret)
+* [Bunker](https://github.com/traguill/Starcraft/wiki/Bunker)
+* Radio Tower
+* Big Command Center
+* [Control Panel](https://github.com/traguill/Starcraft/wiki/Control-Panel)
