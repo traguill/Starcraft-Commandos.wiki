@@ -1,18 +1,18 @@
 # Gameplay
 ## Descripció ràpida del nivell:
-Hi ha 3 bases petites. 
-Hi ha un temps limitat per assaltar cadascuna d’elles, si t’han descobert durant l’assalt. Si es tarda massa en destruir una base petita, donarà l’alarma a la gran i perdràs. Tot i que es pot desactivar la radio de comunicacións situada en un punt alt i allunyat del mapa.
+Hi ha 3 bases petites.   
+Hi ha un temps limitat per assaltar cadascuna d’elles, si t’han descobert durant l’assalt. Si es tarda massa en destruir una base petita, donarà l’alarma a la gran i perdràs. Tot i que es pot desactivar la radio de comunicacións situada en un punt alt i allunyat del mapa.  
 	En cada base s’ha d’agafar un objecte per infiltrar-se:
 *Kit de camuflaje.
 *Documentació dels soldats.
 *Ordre de registro de la Super Base.
-El jugador pot colar-se en els edificis centrals de cada base, per aconseguir l’objecte necessari per la inflitració. Si destrueix tota la base també obtindrà l’objecte.
+El jugador pot colar-se en els edificis centrals de cada base, per aconseguir l’objecte necessari per la inflitració. Si destrueix tota la base també obtindrà l’objecte.  
 Un cop dins de la Base Gran, s’ha de fer el següent:
-Eliminar al general enemic.
-Desactivar la seguretat.
-Demanar ajuda per radio, perquè et vinguin a recollir.
-	Un cop ja has fet les missions de la Base, ja pots posar la bomba.
-	Quan la bomba està col·locada, tens 2 minuts per anar al punt d’extracció i marxar.
+* Eliminar al general enemic.
+* Desactivar la seguretat.
+* Demanar ajuda per radio, perquè et vinguin a recollir.
+	* Un cop ja has fet les missions de la Base, ja pots posar la bomba.
+	* Quan la bomba està col·locada, tens 2 minuts per anar al punt d’extracció i marxar.
 
 ### Base Gran:
 Hi ha unes 8 sales.
