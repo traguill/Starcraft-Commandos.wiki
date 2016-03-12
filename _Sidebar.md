@@ -1,6 +1,6 @@
 ###Starcraft Commandos
 
-* [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft)
+* [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
     * **Units**
         * [Goliath](https://github.com/traguill/Starcraft/wiki/Goliath)
