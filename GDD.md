@@ -8,9 +8,9 @@ There is a limited time to attack each of them , or if they discover you during 
 * False documentation.
 * False warrant.
 
-### Principal objective
 The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
 
+### Principal objective
 Once inside the great base the main objectives are:
 * Eliminate the enemy general.
 * Disable Security.
