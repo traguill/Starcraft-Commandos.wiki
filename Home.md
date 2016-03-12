@@ -22,7 +22,7 @@ Ruben Sardon, Management:  @cumus
 
 
 #  Index
-* [Starcraft](https://github.com/traguill/Starcraft/wiki/Starcraft)
+* [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document) 
 * [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
