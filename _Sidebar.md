@@ -19,7 +19,6 @@
         * [Bunker](https://github.com/traguill/Starcraft/wiki/Bunker)
         * Radio Tower
         * Big Command Center
-        * [Control Panel](https://github.com/traguill/Starcraft/wiki/Control-Panel)
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document) 
 * [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
 * [Art Bible](https://github.com/traguill/Starcraft/wiki/Art-Bible) 
