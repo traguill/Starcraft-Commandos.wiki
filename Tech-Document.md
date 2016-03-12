@@ -33,3 +33,19 @@ Recomended system requirements:
 * Branches will be created only when the task involves coding in several files
 * Members will inform of the creation of a branch
 * Merges will be informed to all team before done
+
+### Version list
+
+This is our list of all the versions that we will release of our game with the dates and the content of each one:
+**Prototype**
+___
+* (20/03/2016) **0.1**: map + camera movement
+* (00/00/0000) **0.2**: units movement + UI reacts to unit selection + pause system
+* (00/00/0000) **0.3**: units abilities + message system to show the objectives
+* (00/00/0000) **0.4**: enemy base + static enemies + combat system with enemies
+* (00/00/0000) **0.5**: objectives system + win/lose system
+___
+**Alpha**
+* (00/00/0000) **0.5**: objectives system + win/lose system
+* (00/00/0000) **0.5**: objectives system + win/lose system
+* (00/00/0000) **0.5**: objectives system + win/lose system
