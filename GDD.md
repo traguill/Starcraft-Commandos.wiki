@@ -1,4 +1,3 @@
-# Gameplay
 ## Brief level design:
 You have to destroy a huge enemy base. But you can't combat to the enemy directly. You must collect some objects to infiltrate into the main base and destroy it with a bomb. This objects (costumes, false documentation, etc.) are located in some small bases guarded for a little patrols, that you must defeat.
 
