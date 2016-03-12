@@ -56,7 +56,6 @@ Subsequently one or more persons will also do external playtesting to see if the
 ![workflow diagram](http://imgur.com/PRC5A1f)
 
 
-
 1-At this point code is being written until it accomplishes its purpose.
 
 
