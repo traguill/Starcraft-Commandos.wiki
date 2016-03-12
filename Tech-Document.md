@@ -49,7 +49,12 @@ ___
 ___
 **Alpha**
 ___
-* (00/00/0000) **0.5**: objectives system + win/lose system   
-* (00/00/0000) **0.5**: objectives system + win/lose system   
-* (00/00/0000) **0.5**: objectives system + win/lose system   
-* (00/00/0000) **0.5**: objectives system + win/lose system   
+* (00/00/0000) **0.6**: minimap + fog of war
+* (00/00/0000) **0.7**: enemy patrol + enemy unit detection
+* (00/00/0000) **0.8**: enemy AI (behavior)
+* (00/00/0000) **0.9**: ?¿
+* (00/00/0000) **1.0**:  ?¿
+
+
+###Build delivery method   
+Every version of the game will be available the date specified previously inside the release folder with the name of the game and the version.   
