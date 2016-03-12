@@ -15,8 +15,8 @@ Once inside the great base the main objectives are:
 * Eliminate the enemy general.
 * Disable Security.
 * Ask for help on the radio so that somone can collect your team.
-	* Once you've done all the missions you can plant the bomb.
-	* You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
+* Once you've done all the missions you can plant the bomb.
+* You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
 
 ### Great Base:
 8 rooms more or less.  
