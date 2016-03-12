@@ -2,7 +2,11 @@
 
 * [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
-    * **Level**  
+    * **Level**
+    * Main Base
+    * Small Base 1
+    * Small Base 2
+    * Small Base 3
     * **Your Squad**
         * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
         * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
