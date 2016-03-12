@@ -1,4 +1,4 @@
-###Starcraft
+###Starcraft Commandos
 
 * [General Analysis](https://github.com/traguill/Starcraft/wiki/General-Analysis)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
