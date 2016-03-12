@@ -10,7 +10,7 @@
         * [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)   
     * **Your Squad**
     * **Enemy**
-    * ***Units***
+    ** **Units**
         * [Command Center](https://github.com/traguill/Starcraft/wiki/Command-Center)
         * [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
         * [Missile Turret](https://github.com/traguill/Starcraft/wiki/Missile-Turret)
