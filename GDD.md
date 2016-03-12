@@ -15,35 +15,35 @@ Once inside the great base the main objectives are:
 	* You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
 
 ### Great Base:
-8 rooms more or less.
-Most part of them are useless.
-There're the Radio room, security room and jails.
-If you do something suspicious like calling for help the alarm will ring.
+8 rooms more or less.  
+Most part of them are useless.  
+There're the Radio room, security room and jails.  
+If you do something suspicious like calling for help the alarm will ring.  
 If the alarm has been given all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
-In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base or you can disable the security by brute force assaulting the room. Both things can make the alarm.   
+In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base or you can disable the security by brute force assaulting the room. Both things can make the alarm. 
 When the security has been disabled they wont take too long to make the alarm.  
 As you disable the security a door to the main objective building will open and you can plant the bomb.  
 Then you must head to the extracion point if you dont want to die because all alarms will be acivated.  
 
 ### Small Base 1:
-	Some anti-ghost turrets.  
-	You must disable them temporaly by using the drone (implosió PEM).  
-	Some enemies will go to make the alarm.  
-	Your team must distract them by shoting or so.
+Some anti-ghost turrets.  
+You must disable them temporaly by using the drone (PEM implosion).  
+Some enemies will go to make the alarm.  
+Your team must distract them by shoting or so. 
 
 ### Small Base 2:
-	There's a group of marines patroling the zone.  
+There's a group of marines patroling the zone.  
 You must discover their moving patron. 
 You see a space where the ghost can pass without beeing discovered.  
 
 ### Small Base 3:
-	High security with tons of marines, so ghost can't infiltrate without being seen.
-	You must snipe enemies with the ghost's new hability.
-The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map..
+High security with tons of marines, so ghost can't infiltrate without being seen.  
+You must snipe enemies with the ghost's new hability.  
+The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map.  
 
 ### New skills:
-	All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.
-PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer
+All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.  
+PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer  
 	*  Observer:
 		** Gives vision.
 		** Is invisible.
