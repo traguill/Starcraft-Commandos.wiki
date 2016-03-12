@@ -1,1 +1,24 @@
-This is a test sidebar
+###Starcraft
+
+* [General Analysis](https://github.com/traguill/Starcraft/wiki/General-Analysis)
+* [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
+    * **Units**
+    * [Goliath](https://github.com/traguill/Starcraft/wiki/Goliath)
+    * [Siege Tank](https://github.com/traguill/Starcraft/wiki/Siege-Tank)
+    * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
+    * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
+    * [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)   
+    * **Structures**
+    * [Command Center](https://github.com/traguill/Starcraft/wiki/Command-Center)
+    * [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
+    * [Missile Turret](https://github.com/traguill/Starcraft/wiki/Missile-Turret)
+    * [Bunker](https://github.com/traguill/Starcraft/wiki/Bunker)
+    * Radio Tower
+    * Big Command Center
+    * [Control Panel](https://github.com/traguill/Starcraft/wiki/Control-Panel)
+* [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document) 
+* [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
+* [Art Bible](https://github.com/traguill/Starcraft/wiki/Art-Bible) 
+* [Tech Document](https://github.com/traguill/Starcraft/wiki/Tech-Document) 
+* [QA Plan](https://github.com/traguill/Starcraft/wiki/QA-Plan) 
+* [Production Plan](https://github.com/traguill/Starcraft/wiki/Production-Plan) 
