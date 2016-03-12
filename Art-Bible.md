@@ -51,8 +51,6 @@ The Engineer, though, may need new sprites. Those will be created from the conce
 
 Provisional Engineer Concept Art:
 
-![](http://imgur.com/gj5Wktq)
-
 An Engineer would make people think about a Marine because of their common abilities. They both share a strong structure intended for the fight. However, an Engineer will have other skills. The Engineer will be able to fix the observer, so this unit will need mechanic tools. The mixture of these ideas lead to a Concept Art like:
 There is, currently, no intention of spreading the range of characters but if it is required, it is possible to count on many other sprite sheets from Starcraft.
 Example of extra sprites:
