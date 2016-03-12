@@ -20,6 +20,8 @@ Aleix Bueso, Design:       @AleixBueso
 
 Ruben Sardon, Management:  @cumus
 
+
+#  Index
 * [General Analysis](https://github.com/traguill/Starcraft/wiki/General-Analysis)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document) 
