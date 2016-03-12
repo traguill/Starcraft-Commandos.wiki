@@ -5,12 +5,19 @@ We will use a lot of new mechanics of other classics of strategy in PC, like Com
 
 #  The Team
 This project is making for a group of students of CITM-UPC (Terrassa, Spain). Our studio is SheepnDreams and is formed by:
+
 Jordi Nunes, Team Lead:    @J-Nunes
+
 Guillem Travila, Code:     @traguill
+
 Martí Pinós, UI:           @iorek
+
 Miquel Gironés, QA:        @SenyoraCatolica
+
 Laura Ripoll, Art & Audio: @laura-96
+
 Aleix Bueso, Design:       @AleixBueso
+
 Ruben Sardon, Management:  @cumus
 
 * [General Analysis](https://github.com/traguill/Starcraft/wiki/General-Analysis)
