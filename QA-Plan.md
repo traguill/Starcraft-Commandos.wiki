@@ -2,11 +2,13 @@ How stabilization will happen, including your QA workflows used during pre­prod
 alpha and beta
 
 
+
+
 **Control:**
 
-
-
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
+
+
 1. We will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
  
 * The head of QA will do a test of about 10 minutes to check the code acts as it is supposed.
@@ -16,6 +18,8 @@ The objective of these tests is to find critical bugs as soon as possible in ord
  
  
  
+
+
 
 2. There will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
  
@@ -27,6 +31,9 @@ The objective of these tests is to find all kinds of errors regardless of their 
  
  
  
+
+
+
 3. Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
 The team will meet again and play the game simultaneously for about thirty minutes. Once the time is over we will collect all the bugs have been found and will be fixed later. Once solved, the playtesting will be repeated over and over until no member of the team finds a bug.
  
