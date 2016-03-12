@@ -2,7 +2,7 @@
 ## Brief level design:
 You have to destroy a huge enemy base. But you can't combat to the enemy directly. You must collect some objects to infiltrate into the main base and destroy it with a bomb. This objects (costumes, false documentation, etc.) are located in some small bases guarded for a little patrols, that you must defeat.
 
-### First objective
+### First part of the mission
 There are three small bases .
 There is a limited time to attack each of them , or if they discover you during the assault . If it takes too much to destroy a small base , will give the alarm to the great one and lose the game. Although it is resolved by disabling the Radio Communications located in a high and removed point of the map.
 	In each base you must get an object:
@@ -12,7 +12,7 @@ There is a limited time to attack each of them , or if they discover you during 
 
 The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
 
-### Principal objective
+### Seconf part of the mission
 Once inside the great base the main objectives are:
 * Eliminate the enemy general.
 * Disable Security.
