@@ -4,7 +4,7 @@ Starcraft Commandos is a mod of one of the best RTS of all times, Starcraft. Thi
 We will use a lot of new mechanics of other classics of strategy in PC, like Commandos: Behind Enemy Lines (1998). The enemy units will have a cone of vision, elements to distract the guards, etc. We will incorporate also new abilities for the units, like granades for marines and a new class: the engineer.
 
 #  The Team
-This project is making for a group of students of CITM-UPC (Terrassa, Spain). Our studio is SheepnDreams and is formed by:
+This project is making for a group of college students of CITM-UPC (Terrassa, Spain). Our studio is SheepnDreams and is formed by:
 
 Jordi Nunes, Team Lead:    @J-Nunes
 
