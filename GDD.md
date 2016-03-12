@@ -1,12 +1,13 @@
 # Gameplay
 ## Brief level design:
+### First objective
 There are three small bases .
 There is a limited time to attack each of them , or if they discover you during the assault . If it takes too much to destroy a small base , will give the alarm to the great one and lose the game. Although it is resolved by disabling the Radio Communications located in a high and removed point of the map.
 	In each base you must get an object:
 * Camouflage kit.
 * False documentation.
 * False warrant. 
-
+### Principal objective
 The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
 
 Once inside the great base the main objectives are:
