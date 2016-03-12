@@ -1,10 +1,12 @@
 # Gameplay
 ## Brief level design:
+You have to destroy into a huge enemy base. But you can't combat to the enemy directly. You must collect some objects to infiltrate into the main base and destroy it with a bomb. This objects (costumes, false documentation, etc.) are located in some small bases guarded for a little patrols, that you must defeat.
+
 ### First objective
 There are three small bases .
 There is a limited time to attack each of them , or if they discover you during the assault . If it takes too much to destroy a small base , will give the alarm to the great one and lose the game. Although it is resolved by disabling the Radio Communications located in a high and removed point of the map.
 	In each base you must get an object:
-* Camouflage kit.
+* Costumes.
 * False documentation.
 * False warrant.
 
