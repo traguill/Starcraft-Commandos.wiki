@@ -1,5 +1,5 @@
 #  Starcraft Commandos
-Starcraft Commandos is a mod of one of the best RTS of all times, Starcraft. This mod is centred in the terran unit ghost, we will create new levels, abilities in order to make the definitive steatlh mission on Starcraft. In Starcraft Commandos you will command a elite squad of terrans formed for 10 skilled soldiers. Every unit is necessary in this mission, so you can't go ahead without a plan. You have to investigate the enemy base, find it weakness and do it quickly and "clear".
+Starcraft Commandos is a mod of one of the best RTS of all times, Starcraft. This mod is centred in the terran unit ghost, we will create new levels, abilities in order to make the definitive steatlh mission on Starcraft. In Starcraft Commandos you will command a elite squad of terrans formed for 10 skilled soldiers. Every unit is necessary in this mission, so you can't just go ahead without a plan. You have to investigate the enemy base, find it weakness and do it quickly and "clear".
 
 * [General Analysis](https://github.com/traguill/Starcraft/wiki/General-Analysis)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
