@@ -1,58 +1,58 @@
 # Gameplay
-## Descripció ràpida del nivell:
-Hi ha 3 bases petites.   
-Hi ha un temps limitat per assaltar cadascuna d’elles, si t’han descobert durant l’assalt. Si es tarda massa en destruir una base petita, donarà l’alarma a la gran i perdràs. Tot i que es pot desactivar la radio de comunicacións situada en un punt alt i allunyat del mapa.  
-	En cada base s’ha d’agafar un objecte per infiltrar-se:
-*Kit de camuflaje.
-*Documentació dels soldats.
-*Ordre de registro de la Super Base.
-El jugador pot colar-se en els edificis centrals de cada base, per aconseguir l’objecte necessari per la inflitració. Si destrueix tota la base també obtindrà l’objecte.  
-Un cop dins de la Base Gran, s’ha de fer el següent:
-* Eliminar al general enemic.
-* Desactivar la seguretat.
-* Demanar ajuda per radio, perquè et vinguin a recollir.
-	* Un cop ja has fet les missions de la Base, ja pots posar la bomba.
-	* Quan la bomba està col·locada, tens 2 minuts per anar al punt d’extracció i marxar.
+## Brief level design:
+There are three small bases .
+There is a limited time to attack each of them , or if they discover you during the assault . If it takes too much to destroy a small base , will give the alarm to the great one and lose the game. Although it is resolved by disabling the Radio Communications located in a high and removed point of the map.
+	In each base you must get an object:
+* Camouflage kit.
+* False documentation.
+* False warrant. 
+The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
+Once inside the great base the main objectives are:
+* Eliminate the enemy general.
+* Disable Security.
+* Ask for help on the radio so that somone can collect your team.
+	* Once you've done all the missions you can plant the bomb.
+	* You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
 
-### Base Gran:
-Hi ha unes 8 sales.
-La majoria son inútils.
-Només n’hi ha 3 que et serveixin Radio, Seguretat i Calabozos.
-El que sigui que s’hagi de fer en alguna d’aquestes 3 sales implica dona l’alarma, potser no immediatament, però si a curt termini (1 o 2 minuts).
-Si es dona l’alarma, si et veu qualsevol soldat anira a per tu. Si la seguretat no ha estat desactivada, els enemics coneixeran la teva posició i aniràn directes a pels teus soldats.
-Per desactivar la seguretat es necessita el permís del general de la Base Central. Aquesta informació la desconeix el jugador. Llavors té dos opcions, anar a matar el general per aconseguir el permís, o assaltar la sala de Seguretat. Totes dues opcions s’hauran de fer amb compte per no fer saltar l’alarma.
-Quan desactivis la seguretat, no tardaran gaire en assabentar-se’n i donaran l’alarma.
-Un cop hagis desactivat la seguretat ja pots accedir a la zona on has de posar la bomba. 
-Un cop posada la bomba, activas la super l’alarma i tothom anirà a la sala on has posat la bomba. No és definitiu.
-T’has de dirigir al punt d’extracció, si abans havies fet lo de la radio, si no muerte.
+### Great Base:
+8 rooms more or less.
+Most part of them are useless.
+There're the Radio room, security room and jails.
+If you do something suspicious like calling for help the alarm will ring.
+If the alarm has been given all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
+In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base or you can disable the security by brute force assaulting the room. Both things can make the alarm.   
+When the security has been disabled they wont take too long to make the alarm.  
+As you disable the security a door to the main objective building will open and you can plant the bomb.  
+Then you must head to the extracion point if you dont want to die because all alarms will be acivated.  
 
-### Base Petita 1:
-	Hi ha unes quantes torretas anti-ghost
-	S’han de inutilitzar momentaniament a través del dron (implosió PEM).
-	Al fer-ho les unitats enemigues voldran donar l’alarma.
-	I el teu equip ho ha de impedir, mentre el ghost es cola.
+### Small Base 1:
+	Some anti-ghost turrets.  
+	You must disable them temporaly by using the drone (implosió PEM).  
+	Some enemies will go to make the alarm.  
+	Your team must distract them by shoting or so.
 
-### Base Petita 2:
-	Hi ha una seguretat de marines patrullant.
-Tu has d’observar el seu patró. 
-I en el moment on hi ha una fisura de seguretat colar-te amb el ghost.
-### Base Petita 3:
-	Hi ha una alta seguretat de marines, que impedeix al Ghost infiltrar-se.
-	L’objectiu matar a un marine amb el ghost a molta distancia.
-La resta de marines enemics, aniran cap al ghost i el jugador ha de preparar una emboscada. Si no es fa prou bé donaràn l’alarma a la Base Central i perdràs.
+### Small Base 2:
+	There's a group of marines patroling the zone.  
+You must discover their moving patron. 
+You see a space where the ghost can pass without beeing discovered.  
 
-### Noves habilitats de les teves unitats:
-	Totes les unitats poden fer el burru, per cridar l’atenció i que els portin als calabazos. (No te sentit en el joc) si et veuen et maten.
-Implosió PEM, desactiva les torretes anti-ghost (1 sol ús). Ingeniero/Observer
-	* Protoss Observer:
-		** Dóna visibilitat.
-		** És invisible.
-		** No ataca.
-	* Ingeniero repara el Observer.
-	* Ingeniero converteix al Observer en la Bomba.
-	* Marines tenen granades (5 per tot l’equip).
-* Ghost té una habilitat especial, amb la qual pot disparar a molta distància i fer insta-kill, però s’està un rato cargant-la. Mentre la carrega està totalment quiet. El temps de càrrega són uns 5 segons.
-* Firebat fa més mal a estructures.
+### Small Base 3:
+	High security with tons of marines, so ghost can't infiltrate without being seen.
+	You must snipe enemies with the ghost's new hability.
+The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map..
+
+### New skills:
+	All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.
+PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer
+	*  Observer:
+		** Gives vision.
+		** Is invisible.
+		** Does not attack.
+	* Engineer repairs the Observer's shield.
+	* Engineer converts the Observer into the Bomb.
+	* Marines have grenades (5 for the whole team, medic's grenades from starcraft).
+* Ghost has a new skill which allows you to shoot an enemy from a very long distance (20 u) and it it insta-kill. While he's charging it he cant move. Charge time 5 seconds. Cooldown 1 min.
+* Firebat doubles damage to structures.
 
 # Units & Structures
 ## Friendly
