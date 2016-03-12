@@ -47,7 +47,7 @@ High security with tons of marines, so ghost can't infiltrate without being seen
 You must snipe enemies with the ghost's new skill.  
 The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map.  
 
-# Friendly Units
+# Your squad
 ### New skills:
 All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.  
 PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer  
