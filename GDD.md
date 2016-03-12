@@ -21,15 +21,15 @@ Once inside the great base the main objectives are:
 * You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
 
 ### Great Base:
-8 rooms more or less.  
-Most part of them are useless.  
-There're the Radio room, security room and jails.  
-If you do something suspicious like calling for help the alarm will ring.  
-If the alarm has been given all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
-In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base or you can disable the security by brute force assaulting the room. Both things can make the alarm. 
-When the security has been disabled they wont take too long to make the alarm.  
-As you disable the security a door to the main objective building will open and you can plant the bomb.  
-Then you must head to the extracion point if you dont want to die because all alarms will be acivated.  
+* 8 rooms more or less.  
+* Most part of them are useless.  
+* There're the Radio room, security room and jails.  
+* If you do something suspicious like calling for help the alarm will ring.  
+* If the alarm has been given all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
+* In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base * or you can disable the security by brute force assaulting the room. Both things can make the alarm. 
+* When the security has been disabled they wont take too long to make the alarm.  
+* As you disable the security a door to the main objective building will open and you can plant the bomb.  
+* Then you must head to the extracion point if you dont want to die because all alarms will be acivated.  
 
 ### Small Base 1:
 Some anti-ghost turrets.  
