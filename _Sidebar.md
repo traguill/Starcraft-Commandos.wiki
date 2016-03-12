@@ -2,13 +2,14 @@
 
 * [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
-    * **Units**
+    * **Level**
         * [Goliath](https://github.com/traguill/Starcraft/wiki/Goliath)
         * [Siege Tank](https://github.com/traguill/Starcraft/wiki/Siege-Tank)
         * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
         * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
         * [Valkyrie](https://github.com/traguill/Starcraft/wiki/Valkyrie)   
-    * **Structures**
+    * **Your Squad**
+    * **Enemy**
         * [Command Center](https://github.com/traguill/Starcraft/wiki/Command-Center)
         * [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
         * [Missile Turret](https://github.com/traguill/Starcraft/wiki/Missile-Turret)
