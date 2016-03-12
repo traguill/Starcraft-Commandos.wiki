@@ -85,4 +85,3 @@ PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). 
 * [Bunker](https://github.com/traguill/Starcraft/wiki/Bunker)
 * Radio Tower
 * Big Command Center
-* [Control Panel](https://github.com/traguill/Starcraft/wiki/Control-Panel)
