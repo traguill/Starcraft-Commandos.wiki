@@ -44,13 +44,13 @@ The rest of marines will leave in search of the ghost, you can prepare an ambush
 ### New skills:
 All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.  
 PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer  
-	*  Observer:
-		** Gives vision.
-		** Is invisible.
-		** Does not attack.
-	* Engineer repairs the Observer's shield.
-	* Engineer converts the Observer into the Bomb.
-	* Marines have grenades (5 for the whole team, medic's grenades from starcraft).
+*  Observer:
+	** Gives vision.
+	** Is invisible.
+	** Does not attack.
+* Engineer repairs the Observer's shield.
+* Engineer converts the Observer into the Bomb.
+* Marines have grenades (5 for the whole team, medic's grenades from starcraft).
 * Ghost has a new skill which allows you to shoot an enemy from a very long distance (20 u) and it it insta-kill. While he's charging it he cant move. Charge time 5 seconds. Cooldown 1 min.
 * Firebat doubles damage to structures.
 
