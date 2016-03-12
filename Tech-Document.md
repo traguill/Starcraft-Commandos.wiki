@@ -42,8 +42,8 @@ ___
 ___
 * (20/03/2016) **0.1**: map + camera movement
 * (00/00/0000) **0.2**: units movement + UI reacts to unit selection + pause system
-* (00/00/0000) **0.3**: units abilities + message system to show the objectives
-* (00/00/0000) **0.4**: enemy base + static enemies + combat system with enemies
+* (00/00/0000) **0.3**: combat system with enemies + static enemies + message system to show the objectives
+* (00/00/0000) **0.4**: enemy base +  units abilities 
 * (00/00/0000) **0.5**: objectives system + win/lose system   
 
 ___
