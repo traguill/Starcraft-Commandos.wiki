@@ -38,7 +38,7 @@ You see a space where the ghost can pass without beeing discovered.
 
 ### Small Base 3:
 High security with tons of marines, so ghost can't infiltrate without being seen.  
-You must snipe enemies with the ghost's new hability.  
+You must snipe enemies with the ghost's new skill.  
 The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map.  
 
 ### New skills:
