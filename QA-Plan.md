@@ -7,26 +7,27 @@ alpha and beta
 
 
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
-First, we will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
+1. We will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
  
-On one hand, the head of QA will do a test of about 10 minutes to check the code acts as it is supposed.
-On the other hand, two members of the group will make a short five-minute test in parallel to ensure that any critical bug escapes.
+* The head of QA will do a test of about 10 minutes to check the code acts as it is supposed.
+* two members of the group will make a short five-minute test in parallel to ensure that any critical bug escapes.
  
 The objective of these tests is to find critical bugs as soon as possible in order to take the other test weekly. If a bug is critical, it is informed to the head of QA with a reprocase and later the head of the program to fix it as quick as possible.
  
  
  
-Second, there will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
+
+2. There will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
  
-On one hand, the whole group will meet and meanwhile make an intensive test of about 15 minutes. This test can detect all types of errors and then the group will create a list of all the bugs that are found and classify them.
+* The whole group will meet and meanwhile make an intensive test of about 15 minutes. This test can detect all types of errors and then the group will create a list of all the bugs that are found and classify them.
  
-On the other hand, one or more external people will make a test, also 15 minutes to check for bugs that the team has not found as an external person can find bugs where the team might not have looked at.
+* One or more external people will make a test, also 15 minutes to check for bugs that the team has not found as an external person can find bugs where the team might not have looked at.
  
 The objective of these tests is to find all kinds of errors regardless of their type of gravity classify and send them to the lead programmer so bugs can be fixed.
  
  
  
-Thirdly, once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
+3. Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
 The team will meet again and play the game simultaneously for about thirty minutes. Once the time is over we will collect all the bugs have been found and will be fixed later. Once solved, the playtesting will be repeated over and over until no member of the team finds a bug.
  
 Subsequently one or more persons will also do external playtesting to see if they are able to find bugs that the team could not.
@@ -40,14 +41,9 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 
 
+
+
 **Workflow:**
-
-
-
-
-
-
-
 
 
 1-At this point code is being written until it accomplishes its purpose.
@@ -72,5 +68,4 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 
 	
-
 
