@@ -6,7 +6,8 @@ There is a limited time to attack each of them , or if they discover you during 
 	In each base you must get an object:
 * Camouflage kit.
 * False documentation.
-* False warrant. 
+* False warrant.
+
 ### Principal objective
 The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
 
