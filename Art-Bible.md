@@ -23,4 +23,51 @@ The sprites will not be built from the scratch in Starcraft Commandos’ but in 
 
 Design decisions set a closed area as the scene of Starcraft Commandos. Terrain art style may not be applied in this case. The inside will be a dark place made up of grey tiles accomplishing the stablished art style standards. The scene will look similar to the image.
 
+# CHARACTERS AND ENEMIES
+
+Most of characters are directly extracted from the original Starcraft. Howbeit, two new classes will be added in Starcraft Commandos: Engineer and Observer. Both the player and the enemy will control Terran units with variation in its amount or type.
+
+The following samples will be the ones appearing in Starcraft Commandos’. The only change that needs to be done is the tone modification of the highlighted color; depending on the team the units belong to, they will be painted in a way or another.
+
+Marine
+Firebat
+Ghost
+Medic
+Observer
+Quantradyne APOD-33 Dropship
+Goliath
+Siege tank
+Valkyrie
+
+As human descendants, Terran keep their appearance, that’s why they use earthly equipment and technology. Cool tones are normally associated with technology and military mechanisms, so they form the range colors which will be used. Their saturation and illumination won’t have any dependency on Terran’s human resemblance but on the general game environment, following the art style rules.
+
+Some Terran use emphasized colors, from the limited scheme, to define better a concrete role. Medics, for instance, use white tones aiming to show their healing power. Its reason of design is the inner relation with curative stuff people attribute to white color.
+
+Terran’s color palette:
+
+A possible design for the Observer unit in Terran, which will be Starcraft Commandos’ main focus, could look like the already existent Protoss Observer.
+Due to Terran’s character, in case the last Observer design is implemented, Protoss’ specific colors will be changed for the purpose of integrating the unit in the Terran atmosphere in accordance with its color palette.
+The Engineer, though, may need new sprites. Those will be created from the concept art bellow.
+
+Provisional Engineer Concept Art:
+
+![](http://imgur.com/gj5Wktq)
+
+An Engineer would make people think about a Marine because of their common abilities. They both share a strong structure intended for the fight. However, an Engineer will have other skills. The Engineer will be able to fix the observer, so this unit will need mechanic tools. The mixture of these ideas lead to a Concept Art like:
+There is, currently, no intention of spreading the range of characters but if it is required, it is possible to count on many other sprite sheets from Starcraft.
+Example of extra sprites:
+
+# GAME OBJECTS AND BUILDINGS
+
+Bomb: The bomb is thought to be the Observer once the Engineer has converted this unit into a bomb. Then, the sprite will be the same one.
+Command Center
+Factory
+Missile Turret
+Bunker
+Control panel
+
+# ANIMATION AND POSES
+
+Each unit will have similar movement and death animations. Anyway, different actions caused by specific abilities need other animation designs.
+
 > _Currently lacking images_
