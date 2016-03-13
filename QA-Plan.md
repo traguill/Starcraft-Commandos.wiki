@@ -9,7 +9,7 @@ alpha and beta_
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
 
 
-![1st test workflow](http://imgur.com/WByeKKN)
+
 
 1- We will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
  
@@ -20,8 +20,8 @@ The objective of these tests is to find critical bugs as soon as possible in ord
  
  
  
+![1st test workflow](http://imgur.com/WByeKKN)
 
-![2nd test workflow](http://imgur.com/oqKio0W)
 
 2- There will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
  
@@ -33,8 +33,8 @@ The objective of these tests is to find critical and major bugs, classify and se
  
  
  
+![2nd test workflow](http://imgur.com/oqKio0W)
 
-![3rd test workflow](http://imgur.com/eyhF6wZ)
 
 3- Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
 The team will meet again and play the game simultaneously for about thirty minutes. Once the time is over we will collect all the bugs have been found and will be fixed later. Once solved, the playtesting will be repeated over and over until no member of the team finds a bug.
@@ -43,7 +43,7 @@ The objective of this test is to eliminate all the bugs.
  
 Subsequently one or more persons will also do external playtesting to see if they are able to find bugs that the team could not.
 
-
+![3rd test workflow](http://imgur.com/eyhF6wZ)
 
 # **Classification**
 
