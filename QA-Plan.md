@@ -14,7 +14,7 @@ The control to detect bugs or other problems may be divided into two different t
 * The head of QA will do a test of about 10 minutes to check the code acts as it is supposed.
 * two members of the group will make a short five-minute test in parallel to ensure that any critical bug escapes.
  
-The objective of these tests is to find critical bugs as soon as possible in order to take the other test weekly. If a bug is critical, it is informed to the head of QA with a reprocase and later the head of the program to fix it as quick as possible.
+The objective of these tests is to find critical bugs as soon as possible in order to take the other test weekly. If a bug is critical, it is informed to the head of QA using a reprocase and later, the QA will aware to the lead programmer so he can decide how to fix it as quick as possible.
  
  
  
@@ -27,7 +27,7 @@ The objective of these tests is to find critical bugs as soon as possible in ord
  
 * One or more external people will make a test, also 15 minutes to check for bugs that the team has not found as an external person can find bugs where the team might not have looked at.
  
-The objective of these tests is to find all kinds of errors regardless of their type of gravity classify and send them to the lead programmer so bugs can be fixed.
+The objective of these tests is to find critical and major bugs, classify and send them to the lead programmer so bugs can be fixed.
  
  
  
@@ -36,6 +36,8 @@ The objective of these tests is to find all kinds of errors regardless of their 
 
 3- Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
 The team will meet again and play the game simultaneously for about thirty minutes. Once the time is over we will collect all the bugs have been found and will be fixed later. Once solved, the playtesting will be repeated over and over until no member of the team finds a bug.
+
+The objective of this test is to eliminate all the bugs.
  
 Subsequently one or more persons will also do external playtesting to see if they are able to find bugs that the team could not.
 
