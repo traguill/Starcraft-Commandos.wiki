@@ -18,7 +18,7 @@ The control to detect bugs or other problems may be divided into two different t
 The objective of these tests is to find critical bugs as soon as possible in order to take the other test weekly. If a bug is critical, it is informed to the head of QA using a reprocase and later, the QA will aware to the lead programmer so he can decide how to fix it as quick as possible.
  
  
-
+![gg](http://vignette1.wikia.nocookie.net/starcraft/images/a/a2/Goliath_SC1_HeadAnim1.gif/revision/latest?cb=20160104214622)
 ![1st test workflow](http://imgur.com/WByeKKN)
 
 
