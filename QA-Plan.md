@@ -69,11 +69,11 @@ We will classify the bugs in three type according to what field of the game it a
 
 2. Sound
 
-3.UI
+3. UI
 
-4.Gameplay
+4. Gameplay
 
-5.IA
+5. IA
 
 * Frequency
 
