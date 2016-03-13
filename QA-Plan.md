@@ -19,7 +19,7 @@ The objective of these tests is to find critical bugs as soon as possible in ord
  
  
 
-![1st test workflow](http://i.imgur.com/WByeKKN.png)
+![1st test workflow](http://i.imgur.com/rZs3MtB.png)
 
 
 2- There will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
@@ -32,7 +32,7 @@ The objective of these tests is to find critical and major bugs, classify and se
  
  
  
-![2nd test workflow](http://imgur.com/oqKio0W)
+![2nd test workflow](http://i.imgur.com/oqKio0W.png)
 
 
 3- Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
@@ -42,7 +42,7 @@ The objective of this test is to eliminate all the bugs.
  
 Subsequently one or more persons will also do external playtesting to see if they are able to find bugs that the team could not.
 
-![3rd test workflow](http://imgur.com/eyhF6wZ)
+![3rd test workflow](http://i.imgur.com/WByeKKN.png)
 
 # **Classification**
 
