@@ -14,6 +14,7 @@ A building or unit should:
 
 A summarizing image which would illustrate the art style Starcraft Commandos is referring to, could be, for instance, the next picture:
 
+![](http://imgur.com/AtDFj0N)
 
 # SETTINGS
 
@@ -29,15 +30,11 @@ Most of characters are directly extracted from the original Starcraft. Howbeit, 
 
 The following samples will be the ones appearing in Starcraft Commandos’. The only change that needs to be done is the tone modification of the highlighted color; depending on the team the units belong to, they will be painted in a way or another.
 
-Marine
-Firebat
-Ghost
-Medic
-Observer
-Quantradyne APOD-33 Dropship
-Goliath
-Siege tank
-Valkyrie
+![](http://imgur.com/P80nTJj)
+
+The next palette color will help at the time the colors will have to be changed:
+
+![](http://imgur.com/KmuhAY0)
 
 As human descendants, Terran keep their appearance, that’s why they use earthly equipment and technology. Cool tones are normally associated with technology and military mechanisms, so they form the range colors which will be used. Their saturation and illumination won’t have any dependency on Terran’s human resemblance but on the general game environment, following the art style rules.
 
@@ -51,6 +48,8 @@ The Engineer, though, may need new sprites. Those will be created from the conce
 
 Provisional Engineer Concept Art:
 
+![](http://imgur.com/S0wyaHy)
+
 An Engineer would make people think about a Marine because of their common abilities. They both share a strong structure intended for the fight. However, an Engineer will have other skills. The Engineer will be able to fix the observer, so this unit will need mechanic tools. The mixture of these ideas lead to a Concept Art like:
 There is, currently, no intention of spreading the range of characters but if it is required, it is possible to count on many other sprite sheets from Starcraft.
 Example of extra sprites:
@@ -58,11 +57,8 @@ Example of extra sprites:
 # GAME OBJECTS AND BUILDINGS
 
 Bomb: The bomb is thought to be the Observer once the Engineer has converted this unit into a bomb. Then, the sprite will be the same one.
-Command Center
-Factory
-Missile Turret
-Bunker
-Control panel
+
+![](http://imgur.com/7oeJ29f)
 
 # ANIMATION AND POSES
 
