@@ -24,7 +24,7 @@
         * Radio Tower
         * Big Command Center
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document)   
-        * [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)
+        *  [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)
 * [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
 * [Art Bible](https://github.com/traguill/Starcraft/wiki/Art-Bible) 
 * [Tech Document](https://github.com/traguill/Starcraft/wiki/Tech-Document) 
