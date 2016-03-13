@@ -18,6 +18,9 @@ Recomended system requirements:
 * **OS**: Windows 7 / Windows 8 / Windows 10 64-bit (latest service pack)
 * **Video Card**: NVIDIA GeForce GTX 650 or AMD Radeon HD 7790 or better
 
+Performance:
+* **FPS**: 60 fps
+* **Original resolution**: 640x480
 
 
 ### History of the game: Original creators, versions, date of release, hardware, etc  
