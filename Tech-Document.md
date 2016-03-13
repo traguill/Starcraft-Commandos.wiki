@@ -1,6 +1,3 @@
-​UML, target hardware, performance budgets, branching policy,
-version list, changelist and build delivery method
-
 ### Code Sytle
 
 The code will follow this style:
