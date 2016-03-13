@@ -44,6 +44,8 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 ![3rd test workflow](http://i.imgur.com/WByeKKN.png)
 
+
+
 # **Classification**
 
 We will classify the bugs using "reprocases". Here is a small standard template of the type of reprocase we will use with a small definition of every part:
