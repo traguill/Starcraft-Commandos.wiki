@@ -44,8 +44,8 @@ ___
 * (20/03/2016) **0.1**: map + camera movement
 * (27/03/2016) **0.2**: units movement + UI reacts to unit selection + pause system
 * (03/04/2016) **0.3**: combat system with enemies + static enemies + message system to show the objectives
-* (10/04/2016) **0.4**: enemy base +  units abilities 
-* (18/04/2016) **0.5**: objectives system + win/lose system   
+* (10/04/2016) **0.4**: enemy base + units abilities
+* (18/04/2016) **0.5**: objectives system + win/lose system
 
 ___
 **Alpha**
