@@ -45,6 +45,37 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 
 
+
+# **Workflow:**
+
+
+
+
+
+1-At this point code is being written until it accomplishes its purpose.
+
+
+2-At this point code has been written and it is ready to be tested.
+
+
+3-At this point code is tested to ensure that there are no bugs and that it accomplishes its function.
+
+
+
+4-Once finished the test, two things can happen:
+
+    a.There are no bugs or their priority according to the type of test is less important and the code passes to the done state
+    b.One or more priority bugs have been found depending on the type of the test and the tester has to send a reprocase for every bug found to the QA leader.
+
+
+5-If a reprocase is sent to the QA leader, he has to check the bug and then contact with the lead programmer to plan a solution.
+
+    a.Is possible that the reprocase sent by the tester has not been sent correctly, so the head of QA can ask to the        tester he has to create a new reprocase, this time done well.
+
+
+
+
+
 # **Classification**
 
 We will classify the bugs using "reprocases". Here is a small standard template of the type of reprocase we will use with a small definition of every part:
@@ -97,32 +128,6 @@ This describes some more info about the bug. His part is optional.
 
 
 
-
-# **Workflow:**
-
-
-
-
-
-1-At this point code is being written until it accomplishes its purpose.
-
-
-2-At this point code has been written and it is ready to be tested.
-
-
-3-At this point code is tested to ensure that there are no bugs and that it accomplishes its function.
-
-
-
-4-Once finished the test, two things can happen:
-
-    a.There are no bugs or their priority according to the type of test is less important and the code passes to the done state
-    b.One or more priority bugs have been found depending on the type of the test and the tester has to send a reprocase for every bug found to the QA leader.
-
-
-5-If a reprocase is sent to the QA leader, he has to check the bug and then contact with the lead programmer to plan a solution.
-
-    a.Is possible that the reprocase sent by the tester has not been sent correctly, so the head of QA can ask to the        tester he has to create a new reprocase, this time done well.
 
 
 	
