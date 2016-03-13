@@ -15,6 +15,6 @@ We'll keep the original Main Menu and the ID user register. The rest is going to
 ####  In-game UI breakdown   
 In order to understand SC UI, we need to break it into smaller modules. This is the result:  
 [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
-[Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)
-[Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)   
+[Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)   
+[Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)      
 [Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel) 
