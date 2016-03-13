@@ -3,7 +3,7 @@ Starcraft Commandos is a mod of one of the best RTS of all times, Starcraft. Thi
 
 In Starcraft Commandos you will command a elite squad of terrans formed by 10 skilled soldiers. Every unit is necessary in this mission, so you can't just go ahead without a plan. You have to investigate the enemy base, find their weakness and do it quickly and "clear".
 
-We will use a lot of new mechanics of other classics of strategy in PC, like Commandos: Behind Enemy Lines (1998). The enemy units will have a cone of vision, elements to distract the guards, etc. We will incorporate also new abilities for the units, like granades for marines and a new class: the engineer.
+We will use a lot of new mechanics of other classics of strategy in PC, like _Commandos: Behind Enemy Lines_ (1998). The enemy units will have a cone of vision, elements to distract the guards, etc. We will incorporate also new abilities for the units, like granades for marines and a new class: the engineer.
 
 ***
 
