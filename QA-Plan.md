@@ -1,10 +1,10 @@
-# 1. How stabilization will happen, including your QA workflows used during pre­production,
+How stabilization will happen, including your QA workflows used during pre­production,
 alpha and beta
 
 
 
 
-## **Control:**
+**Control:**
 
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
 
@@ -45,7 +45,7 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 **Classification**
 
-We will classify the bugs using "reprocases". Here is a small standart template of the type of reprocase we will use with a small definition of every part:
+We will classify the bugs using "reprocases". Here is a small standard template of the type of reprocase we will use with a small definition of every part:
 
 
 * _Class_
@@ -54,10 +54,9 @@ We will classify the bugs in three type of classes:
 
 1. Critical bugs: Type of bug that does not allow the player to continue playing.
 
-2. Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
+2. Major bugs: These bugs are general errors that negatively affects gameplay for the user, but do not halt progression.
 
-3. Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
-detect.
+3. Minor bugs: These bugs are minor errors that do not significantly affect gameplay, and may be difficult for the average consumer to notice or detect.
 
 
 
@@ -77,21 +76,21 @@ We will classify the bugs in three type according to what field of the game it a
 
 * _Frequency_
 
-this describes how often the bug appear during the playtesting
+This describes how often the bug appear during the playtesting
 
 * _STEPS TO REPRODUCE_
 
-This describes what the player have to do so the bug appear.
+This describes what the player has to do so the bug appear.
 
 
 * _RESULTS_
 
-this describes what the bugged code does instead of its original pourpose.
+This describes what the bugged code does instead of its original pourpose.
 
 
 * _ADDITIONAL INFO_
 
-this describes some more info about the bug. his part is optional.
+This describes some more info about the bug. His part is optional.
 
 
 
