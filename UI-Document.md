@@ -18,4 +18,7 @@ In order to understand SC in-game UI, we need to break it into smaller modules. 
 [Entity info](https://github.com/traguill/Starcraft/wiki/Entity-Info)   
 [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)      
 [Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel)   
+
+***
+
 ![](http://i.imgur.com/YrLV1sl.png)
