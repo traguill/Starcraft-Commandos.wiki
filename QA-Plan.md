@@ -1,4 +1,4 @@
-How stabilization will happen, including your QA workflows used during pre­production,
+1. How stabilization will happen, including your QA workflows used during pre­production,
 alpha and beta
 
 
@@ -51,9 +51,9 @@ We will classify the bugs using "reprocases". Here is a small standart template 
 * Class
 
 We will classify the bugs in three types:
-1. Critical bugs: Type of bug that does not allow the player to continue playing.
-2. Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
-3. Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
+1.Critical bugs: Type of bug that does not allow the player to continue playing.
+2.Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
+3.Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
 detect.
 
 
