@@ -1,8 +1,8 @@
 Displays in a schematic way the portion of map the player has discovered and the units inside it.   
 There are 3 different areas inside the minimap and so, they're displayed in different ways:
 * Visible   
-* Discovered but not visible   
-* Undiscovered 
+* Seen 
+* Not Seen 
 
 ***
 ![](http://i.imgur.com/6L5xDEC.jpg)
