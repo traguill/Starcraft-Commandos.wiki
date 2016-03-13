@@ -8,19 +8,19 @@ We will use a lot of new mechanics of other classics of strategy in PC, like Com
 #  The Team
 This project is making for a group of college students of CITM-UPC (Terrassa, Barcelona, Spain). Our studio is SheepnDreams and is formed by:
 
-* [Jordi Nunes, Team Lead](https://github.com/J-Nunes)
+* [Jordi Nunes](https://github.com/J-Nunes), Team Lead
 
-* [Guillem Travila, Code](https://github.com/traguill)
+* [Guillem Travila](https://github.com/traguill), Code
 
-* [Martí Pinós, UI](https://github.com/martipm1)
+* [Martí Pinós](https://github.com/martipm1), UI
 
-* [Miquel Gironés, QA](https://github.com/SenyoraCatolica)
+* [Miquel Gironés](https://github.com/SenyoraCatolica), QA
 
-* [Laura Ripoll, Art & Audio](https://github.com/laura-96)
+* [Laura Ripoll](https://github.com/laura-96), Art & Audio
 
-* [Aleix Bueso, Design](https://github.com/AleixBueso)
+* [Aleix Bueso](https://github.com/AleixBueso), Design
 
-* [Ruben Sardon, Management](https://github.com/cumus)
+* [Ruben Sardon(https://github.com/cumus), Management]
 
 
 #  Index
