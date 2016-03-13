@@ -47,14 +47,15 @@ ___
 * (10/04/2016) **0.4**: enemy base + units abilities
 * (18/04/2016) **0.5**: objectives system + win/lose system
 
+Note: prototype will not include all units.
 ___
 **Alpha**
 ___
 * (24/04/2016) **0.6**: minimap + fog of war
-* (01/05/2016) **0.7**: enemy patrol + enemy unit detection
+* (01/05/2016) **0.7**: all abilities of all units + all enemy buildings
 * (08/05/2016) **0.8**: enemy AI (behavior)
-* (00/00/2016) **0.9**: ?¿
-* (13/05/2016) **1.0**:  ?¿
+* (00/00/2016) **0.9**: final game events
+* (13/05/2016) **1.0**: close the game
 
 
 ###Build delivery method   
