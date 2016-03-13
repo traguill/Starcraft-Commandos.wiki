@@ -48,7 +48,7 @@ Subsequently one or more persons will also do external playtesting to see if the
 We will classify the bugs using "reprocases". Here is a small standart template of the type of reprocase we will use with a small definition of every part:
 
 
-_* Class_
+* _Class_
 
 We will classify the bugs in three type of classes:
 
@@ -61,7 +61,7 @@ detect.
 
 
 
-_* Type_
+* _Type_
 
 We will classify the bugs in three type according to what field of the game it affects:
 
@@ -75,21 +75,21 @@ We will classify the bugs in three type according to what field of the game it a
 
 5. IA
 
-_* Frequency_
+* _Frequency_
 
 this describes how often the bug appear during the playtesting
 
-_* STEPS TO REPRODUCE_
+* _STEPS TO REPRODUCE_
 
 This describes what the player have to do so the bug appear.
 
 
-_* RESULTS_
+* _RESULTS_
 
 this describes what the bugged code does instead of its original pourpose.
 
 
-_* ADDITIONAL INFO_
+* _ADDITIONAL INFO_
 
 this describes some more info about the bug. his part is optional.
 
