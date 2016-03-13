@@ -1,0 +1,1 @@
+The main obective of the mission. You must get inside the base to deal with it. Can only be destroyed with the bomb.
