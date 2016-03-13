@@ -29,6 +29,6 @@ Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraf
 ***
 
 ### History of the game: 
-* **Original creators:**
-* date of release
-* versions
+* **Original creators:** Blizzard Entertainment (developer & publisher)
+* **Date of release:** March 31, 1998 on PC. 1999 on Mac. June 13, 2000 on Nintendo 64.
+* **Versions:** The latest version of Starcraft is 1.16.1 released in January 21, 2009. 
