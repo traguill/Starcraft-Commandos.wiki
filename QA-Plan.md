@@ -8,7 +8,7 @@ alpha and beta_
 
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
 
-
+imgur.com/eyhF6wZ
 
 
 1- We will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
