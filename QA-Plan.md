@@ -80,17 +80,17 @@ We will classify the bugs in three type according to what field of the game it a
 
 This describes how often the bug appear during the playtesting
 
-###STEPS TO REPRODUCE
+###Steps to reproduce
 
 This describes what the player has to do so the bug appear.
 
 
-###RESULTS
+###Results
 
 This describes what the bugged code does instead of its original purpose.
 
 
-###ADDITIONAL INFO
+###Additional info
 
 This describes some more info about the bug. His part is optional.
 
