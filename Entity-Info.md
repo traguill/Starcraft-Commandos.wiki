@@ -6,6 +6,12 @@ Depending on the entity type it's composed of different elements:
 
 Even though they've got different attributes, they share the same structure.
 
+***
+![](http://i.imgur.com/e6MxrqE.jpg)
+
+***
+
+
 #### UI Elements
 Element Name: Entity Name
  * Type: Label
