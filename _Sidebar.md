@@ -24,7 +24,7 @@
         * Radio Tower
         * Big Command Center
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document)    
-        *  [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu) 
+        *  [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)   
         *  [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)     
         *  [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)      
         *  [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)         
