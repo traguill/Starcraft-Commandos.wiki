@@ -7,7 +7,6 @@ Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraf
 
 ### Technical profile:
 Minimum system requirements:
-***
   
 * **CPU**: Intel Core 2 Duo or AMD Athlon 64 X2 5600+
 * **RAM**: 2 GB
