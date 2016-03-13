@@ -13,6 +13,10 @@ The code will follow this style:
 
 * **Files**: PascalCase  
    ex: `ModuleCamera.cpp`
+* **Enums**: ALL CAPS and snake_case
+   ex: 'enum STATE' or 'enum STATE_MACHINE`
+* **Defines**: ALL CAPS   
+   ex: '#define SPEED' or '#define SPEED_MARINE'
 
 ### Target Hardware
 
