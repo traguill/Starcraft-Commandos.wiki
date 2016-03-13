@@ -9,7 +9,7 @@ To do that we need to know what we're talking about:
 Starcraft in-game UI consists, basically, in an information bar at the bottom of the window, where is showed all the information. There's also, in the upper right corner, a label with all the information related to resources. As in this mod  there's no building mechanics, this will be deleted.
 
 ####  Main Menu 
-We'll keep the original Main Menu and the ID user register. The rest is going to be deleted, as it's not needed for the mod. 
+We'll keep the original Single Player button in the Main Menu. The rest is going to be deleted, as it's not needed for the mod. 
 [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)
 
 ####  In-game UI breakdown   
