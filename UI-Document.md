@@ -12,6 +12,10 @@ Starcraft in-game UI consists, basically, in an information bar at the bottom of
 We'll keep the original Single Player button in the Main Menu. The rest is going to be deleted, as it's not needed for the mod. 
 [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)
 
+***
+
+![](http://i.imgur.com/YrLV1sl.png)
+
 ####  In-game UI breakdown   
 In order to understand SC in-game UI, we need to break it into smaller modules. This is the result:  
 [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
@@ -21,4 +25,9 @@ In order to understand SC in-game UI, we need to break it into smaller modules. 
 
 ***
 
-![](http://i.imgur.com/YrLV1sl.png)
+![](http://i.imgur.com/wdb2kjU.jpg)
+
+
+***
+
+![](http://i.imgur.com/kfsDhp5.png)
