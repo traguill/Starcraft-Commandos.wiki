@@ -24,11 +24,11 @@
         * Radio Tower
         * Big Command Center
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document)    
-        *  [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)   
-        *  [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)     
-        *  [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)      
-        *  [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)         
-        *  [Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel)    
+        * [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)   
+        * [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)     
+        * [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)      
+        * [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)         
+        * [Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel)    
 * [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
 * [Art Bible](https://github.com/traguill/Starcraft/wiki/Art-Bible) 
 * [Tech Document](https://github.com/traguill/Starcraft/wiki/Tech-Document) 
