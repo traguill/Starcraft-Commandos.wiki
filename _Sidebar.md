@@ -26,7 +26,7 @@
 * [UI Document](https://github.com/traguill/Starcraft/wiki/UI-Document)    
     * [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)   
     * [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)     
-    * [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)      
+    * [Unit info](https://github.com/traguill/Starcraft/wiki/Entity-Info)      
     * [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)         
     * [Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel)    
 * [Audio Bible](https://github.com/traguill/Starcraft/wiki/Audio-Bible) 
