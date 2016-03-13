@@ -83,5 +83,5 @@ PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). 
 * [Factory](https://github.com/traguill/Starcraft/wiki/Factory)
 * [Missile Turret](https://github.com/traguill/Starcraft/wiki/Missile-Turret)
 * [Bunker](https://github.com/traguill/Starcraft/wiki/Bunker)
-* Radio Tower
-* Big Command Center
+* [Radio Tower](https://github.com/traguill/Starcraft/wiki/Radio-Tower)
+* [Big Command Center](https://github.com/traguill/Starcraft/wiki/Big-Command-Center)
