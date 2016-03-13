@@ -13,7 +13,7 @@ We'll keep the original Single Player button in the Main Menu. The rest is going
 [More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)
 
 ####  In-game UI breakdown   
-In order to understand SC UI, we need to break it into smaller modules. This is the result:  
+In order to understand SC in-game UI, we need to break it into smaller modules. This is the result:  
 [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
 [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)   
 [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)      
