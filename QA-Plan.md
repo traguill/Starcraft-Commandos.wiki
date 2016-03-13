@@ -18,7 +18,7 @@ The control to detect bugs or other problems may be divided into two different t
 The objective of these tests is to find critical bugs as soon as possible in order to take the other test weekly. If a bug is critical, it is informed to the head of QA using a reprocase and later, the QA will aware to the lead programmer so he can decide how to fix it as quick as possible.
  
  
- 
+![gg](https://www.google.es/imgres?imgurl=https://upload.wikimedia.org/wikipedia/commons/c/c4/Lleyn_sheep.jpg&imgrefurl=https://en.wikipedia.org/wiki/Lleyn_sheep&h=688&w=965&tbnid=qio0hPpV6QqM8M:&docid=1iFKKW4mCUr6ZM&ei=J7HlVp_EBIGpadWXoHg&tbm=isch&ved=0ahUKEwjf84mTpb7LAhWBVBoKHdULCA8QMwgzKAIwAg)
 ![1st test workflow](http://imgur.com/WByeKKN)
 
 
