@@ -50,22 +50,48 @@ We will classify the bugs using "reprocases". Here is a small standart template 
 
 * Class
 
-We will classify the bugs in three types:
-1.Critical bugs: Type of bug that does not allow the player to continue playing.
+We will classify the bugs in three type of classes:
 
-2.Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
+1. Critical bugs: Type of bug that does not allow the player to continue playing.
 
-3.Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
+2. Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
+
+3. Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
 detect.
 
 
 
 * Type
+
+We will classify the bugs in three type according to what field of the game it affects:
+
+1. Graphics
+
+2. Sound
+
+3.UI
+
+4.Gameplay
+
+5.IA
+
 * Frequency
+
+this describes how often the bug appear during the playtesting
+
 * STEPS TO REPRODUCE
+
+This describes what the player have to do so the bug appear.
+
+
 * RESULTS
+
+this describes what the bugged code does instead of its original pourpose.
+
+
 * ADDITIONAL INFO
 
+this describes some more info about the bug. his part is optional.
 
 
 
