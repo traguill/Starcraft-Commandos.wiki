@@ -20,7 +20,7 @@ This project is making for a group of college students of CITM-UPC (Terrassa, Ba
 
 * [Aleix Bueso](https://github.com/AleixBueso), Design
 
-* [Ruben Sardon(https://github.com/cumus), Management]
+* [Ruben Sardon](https://github.com/cumus), Management
 
 
 #  Index
