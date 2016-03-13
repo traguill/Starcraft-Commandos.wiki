@@ -10,13 +10,11 @@ Starcraft in-game UI consists, basically, in an information bar at the bottom of
 
 ####  Main Menu 
 We'll keep the original Main Menu and the ID user register. The rest is going to be deleted, as it's not needed for the mod. 
+[More info](https://github.com/traguill/Starcraft/wiki/Main-Menu)
 
 ####  In-game UI breakdown   
 In order to understand SC UI, we need to break it into smaller modules. This is the result:  
 [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
-Selected Entity Info Panel + Portrait   
-Pause Menu   
-Command Panel   
-   
-   
-  >  (All images are missing and so do the UMLs. I intend to link the elements of the UI to another wiki pages in order to extend the info.)
+[Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)
+[Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)   
+[Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel) 
