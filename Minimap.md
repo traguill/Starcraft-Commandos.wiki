@@ -4,6 +4,11 @@ There are 3 different areas inside the minimap and so, they're displayed in diff
 * Discovered but not visible   
 * Undiscovered 
 
+***
+![](http://i.imgur.com/6L5xDEC.jpg)
+***
+
+
 #### UI Elements    
 Minimap
 * Element Name: Minimap
