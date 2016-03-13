@@ -13,3 +13,9 @@ Range: 1
 * **Stimpack**: Marines and firebats double their rate of fire and increase their movement rate for a limited period of time.
  * Hotkey: T
  * Cost: 10HP
+* **Grenade**: Launches a grenade that explodes when it touces the ground.
+ * Hotkey: G
+ * Range: 9
+ * Area 3x3 zone
+ * Damage: Insta-kill
+ * Cost: None but only usable 5 times.
