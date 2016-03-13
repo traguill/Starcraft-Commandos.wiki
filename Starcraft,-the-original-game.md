@@ -5,6 +5,8 @@ In late nineties it was born another mythical RTS Age of Empires (1997). Age of 
 
 Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraft II was released, so the sells of the first one fell down.
 
+***
+
 ### Technical profile:
 **Minimum system requirements:**
   
@@ -23,6 +25,8 @@ Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraf
 * **FPS**: 60 fps
 * **Original resolution**: 640x480
 
+
+***
 
 ### History of the game: 
 * **Original creators:**
