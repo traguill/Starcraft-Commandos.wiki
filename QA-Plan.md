@@ -9,6 +9,8 @@ alpha and beta_
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
 
 
+![1st test workflow](http://imgur.com/WByeKKN)
+
 1- We will use a system of "quick tests". This type of test will be done when the lead programmer gives new code that in principle  is ready to implement. The realization of this kind of test will take place as follows:
  
 * The head of QA will do a test of about 10 minutes to check the code acts as it is supposed.
@@ -19,7 +21,7 @@ The objective of these tests is to find critical bugs as soon as possible in ord
  
  
 
-
+![2nd test workflow](http://imgur.com/oqKio0W)
 
 2- There will be a system of weekly tests. This test is done every one or two weeks, depends on progress in the code section and will be as follows:
  
@@ -32,7 +34,7 @@ The objective of these tests is to find critical and major bugs, classify and se
  
  
 
-
+![3rd test workflow](http://imgur.com/eyhF6wZ)
 
 3- Once the head of programming affirm that we have already implemented all the code necessary to make the point of delivery, such as the presentation of the alpha, the team will be limited exclusively to playtest.
 The team will meet again and play the game simultaneously for about thirty minutes. Once the time is over we will collect all the bugs have been found and will be fixed later. Once solved, the playtesting will be repeated over and over until no member of the team finds a bug.
@@ -85,7 +87,7 @@ This describes what the player has to do so the bug appear.
 
 * _RESULTS_
 
-This describes what the bugged code does instead of its original pourpose.
+This describes what the bugged code does instead of its original purpose.
 
 
 * _ADDITIONAL INFO_
@@ -99,7 +101,7 @@ This describes some more info about the bug. His part is optional.
 **Workflow:**
 
 
-![workflow diagram](http://imgur.com/PRC5A1f)
+
 
 
 1-At this point code is being written until it accomplishes its purpose.
@@ -114,8 +116,8 @@ This describes some more info about the bug. His part is optional.
 
 4-Once finished the test, two things can happen:
 
-    a.There are no bugs and the code passes to the done state
-    b.One or more bugs have been found and the tester has to send a reprocase for every bug found to the QA leader.
+    a.There are no bugs or their priority according to the type of test is less important and the code passes to the done state
+    b.One or more priority bugs have been found depending on the type of the test and the tester has to send a reprocase for every bug found to the QA leader.
 
 
 5-If a reprocase is sent to the QA leader, he has to check the bug and then contact with the lead programmer to plan a solution.
