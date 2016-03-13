@@ -7,7 +7,7 @@ Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraf
 
 ***
 
-### Technical profile:
+### Technical profile
 **Minimum system requirements:**
   
 * **CPU**: Intel Core 2 Duo or AMD Athlon 64 X2 5600+
@@ -28,7 +28,7 @@ Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraf
 
 ***
 
-### History of the game: 
+### History of the game
 * **Original creators:** Blizzard Entertainment (developer & publisher)
 * **Date of release:** March 31, 1998 on PC. 1999 on Mac. June 13, 2000 on Nintendo 64.
 * **Versions:** The latest version of Starcraft is 1.16.1 released in January 21, 2009. [Starcraft version history](http://starcraft.wikia.com/wiki/StarCraft_version_history)
