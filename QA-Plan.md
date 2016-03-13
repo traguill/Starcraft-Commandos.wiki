@@ -43,9 +43,25 @@ Subsequently one or more persons will also do external playtesting to see if the
 
 
 
+**Classification**
+
+We will classify the bugs using "reprocases". Here is a small standart template of the type of reprocase we will use with a small definition of every part:
 
 
+* Class
 
+We will classify the bugs in three types:
+1. Critical bugs: Type of bug that does not allow the player to continue playing.
+2. Major bugs: These bugs are general errors that negativelyaffects gameplay for the user, but do not haltprogression.
+3. Minor bugs: These bugs are minor errors that do notsignificantly affect gameplay, and may bedifficult for the average consumer to notice or
+detect.
+
+
+* Type
+* Frequency
+* STEPS TO REPRODUCE
+* RESULTS
+* ADDITIONAL INFO
 
 
 
