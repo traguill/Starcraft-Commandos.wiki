@@ -1,65 +1,64 @@
 #Level
-## Brief level design:
-You have to destroy a huge enemy base. But you can't combat to the enemy directly. You must collect some objects to infiltrate into the main base and destroy it with a bomb. This objects (costumes, false documentation, etc.) are located in some small bases guarded for a little patrols, that you must defeat.
+## Brief Level Design:
+You have to destroy a huge enemy base, but you can't fight the enemy directly. You must collect objects to infiltrate into the main base and destroy it by depleting a bomb. These objects such as costumes, false documentation, etc. are located in smaller bases guarded by small patrol groups you must defeat.
 
-### First part of the mission
-There are three small bases .
-There is a limited time to attack each of them , or if they discover you during the assault . If it takes too much to destroy a small base , will give the alarm to the great one and lose the game. Although it is resolved by disabling the Radio Communications located in a high and removed point of the map.
-	In each base you must get an object:
+### First Part of the Mission
+There are three small bases and a limited time to attack each of them. If the player takes too much time to destroy a small base it will trigger an alarm to the main base and you lose the bout; though it can be solved by disabling the Radio Communications located in a high and removed point of the map beforehand.
+	In each base you find an object:
 * Costumes.
 * False documentation.
 * False warrant.
 
-The player can enter the main buildings from each base in order to get the object he's looking for o destroying the whole base will give you the object too.  
+The player can enter the main building from each base in order to get the object he/she's looking for. Destroy the building will also drop the object.  
 
 ### Second part of the mission
-Once inside the great base the main objectives are:
+Once inside the main base the objectives are:
 * Eliminate the enemy general.
 * Disable Security.
-* Ask for help on the radio so that somone can collect your team.
-* Once you've done all the missions you can plant the bomb.
-* You have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
+* Ask for help on the radio to summon an ally transport.
+* Once you've done all the missions you can deploy the bomb.
+* Upon bomb activation you have 2 min before the bomb explodes so you have to go to the extraction point and wait for the ship.
 
-### Great Base:
-* 8 rooms more or less.  
-* Most part of them are useless.  
-* There're the Radio room, security room and jails.  
-* If you do something suspicious like calling for help the alarm will ring.  
-* If the alarm has been given all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
-* In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base * or you can disable the security by brute force assaulting the room. Both things can make the alarm. 
-* When the security has been disabled they wont take too long to make the alarm.  
-* As you disable the security a door to the main objective building will open and you can plant the bomb.  
-* Then you must head to the extracion point if you dont want to die because all alarms will be acivated.  
+### Main Base:
+* About 8 rooms in total.  
+* Most rooms are useless.  
+* Key rooms: Radio Room, Security Room and Jails.
+* If you do something suspicious like calling for help the alarm will trigger.  
+* If the alarm triggers all enemy soldiers will attack you if they see you, if the defense hasn't been disabled they'll know your location.  
+* In order to disable the security you'll need the general's pass. This can be obtained by killing the general in the base * or you can disable the security by brute force assaulting the room. Both trigger the alarm. 
+* When the security has been disabled they wont take too long to notice and trigger alarm.  
+* As you disable the security a door to the main objective building will open for bomb deploy.  
+* Then, you must head to the extracion point if you want to survive: all alarms will be acivated.  
 
-### Small Base 1:
-Some anti-ghost turrets.  
+### Small Base 1
+Anti-ghost turrets.  
 You must disable them temporaly by using the drone (PEM implosion).  
-Some enemies will go to make the alarm.  
-Your team must distract them by shoting or so. 
+Some enemies will go try and trigger the alarm.  
+Your team must distract them or shoot them down. 
 
-### Small Base 2:
-There's a group of marines patroling the zone.  
-You must discover their moving patron. 
-You see a space where the ghost can pass without beeing discovered.  
+### Small Base 2
+A group of marines patrol the zone.  
+You must discover their moving patron before passing without beeing seen.  
 
-### Small Base 3:
+### Small Base 3
 High security with tons of marines, so ghost can't infiltrate without being seen.  
 You must snipe enemies with the ghost's new skill.  
-The rest of marines will leave in search of the ghost, you can prepare an ambush between two small hills on the map.  
+The rest of marines will leave in search of the ghost; you can prepare an ambush between two small hills on the map.  
 
 # Your squad
 ### New skills:
-All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.  
-PEM implosion, disables all anti-ghost turrets in a radius (1 use, big radius). Engineer/Observer  
-* Observer:
-* Gives vision.
+
+* **Jokes**: All units can make jokes inside the central base, only one use, and it makes the enemies take you to jail.  
+* **PEM implosion**: disables all anti-ghost turrets in a radius (1 use, big radius).
+* **Observer**:
  * Is invisible.
  * Does not attack.
- * Engineer repairs the Observer's shield.
-* Engineer converts the Observer into the Bomb.
-* Marines have grenades (5 for the whole team, medic's grenades from starcraft).
-* Ghost has a new skill which allows you to shoot an enemy from a very long distance (20 u) and it it insta-kill. While he's charging it he cant move. Charge time 5 seconds. Cooldown 1 min.
-* Firebat doubles damage to structures.
+* **Engineer**:
+ * Repairs the Observer's shield.
+ * Converts the Observer into the Bomb.
+* **Grenades**: Marines have grenades (5 for the whole team, medic's grenades from starcraft).
+* **Shipe**: Ghost has a new skill which allows you to shoot an enemy from a very long distance (20 u); one shot kills any unit. While he's charging it he can't move. Charge time is 5 seconds. Cooldown is 1 min.
+* **Weakpoint**: Firebat doubles damage to structures.
 
 ### Units
 * x4 [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
