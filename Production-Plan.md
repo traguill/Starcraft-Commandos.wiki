@@ -1,6 +1,6 @@
 # Production Plan
 ***
-![Work Calendar Diagram](https://github.com/cumus/MVS-Basic-TDA-s/blob/master/Public%20Resources/Production%20Plan%20v2.png?raw=true)
+![Work Calendar](https://github.com/cumus/MVS-Basic-TDA-s/blob/master/Public%20Resources/Production%20Plan%20v3.png?raw=true)
 
 ## Risk and Contingency List
 
