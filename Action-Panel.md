@@ -1,1 +1,5 @@
-## Action Panel
+### Functionality
+
+#### Panel workflow
+As it is the most complex part of the in-game UI, we will use a diagram to explain it's performance.
+> Can't display the diagram
