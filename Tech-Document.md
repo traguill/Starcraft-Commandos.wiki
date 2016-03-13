@@ -62,3 +62,7 @@ ___
 
 ###Build delivery method   
 Every version of the game will be available the date specified previously inside the release folder with the name of the game and the version.   
+
+
+###UML
+The [UML](https://creately.com/diagram/ilpa8s381/Eu66bkXk4Ah4z2EWKiwJvX5iAfk%3D) base of the game. May change during development.
