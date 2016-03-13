@@ -6,23 +6,25 @@ In late nineties it was born another mythical RTS Age of Empires (1997). Age of 
 Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraft II was released, so the sells of the first one fell down.
 
 ### Technical profile:
-Minimum system requirements:
+**Minimum system requirements:**
   
 * **CPU**: Intel Core 2 Duo or AMD Athlon 64 X2 5600+
 * **RAM**: 2 GB
 * **OS**: Windows XP/Windows Vista/Windows 7/Windows 8 /Windows 10 (Updated with the latest Service Packs) with DirectX 9.0c
 * **Video Card**: NVIDIA GeForce 7600 GT or ATI Radeon HD 2600 XT or Intel HD Graphics 3000 or better
   
-Recomended system requirements:
+**Recomended system requirements:**
 * **CPU**: Intel Core i5 or AMD FX Series Processor or better
 * **RAM**: 4 GB
 * **OS**: Windows 7 / Windows 8 / Windows 10 64-bit (latest service pack)
 * **Video Card**: NVIDIA GeForce GTX 650 or AMD Radeon HD 7790 or better
 
-Performance:
+**Performance:**
 * **FPS**: 60 fps
 * **Original resolution**: 640x480
 
 
 ### History of the game: 
-Original creators, versions, date of release, hardware, etc  
+* **Original creators:**
+* date of release
+* versions
