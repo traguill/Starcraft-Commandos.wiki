@@ -12,15 +12,15 @@ This project is making for a group of college students of CITM-UPC (Terrassa, Ba
 
 * [Guillem Travila, Code](https://github.com/traguill)
 
-* Martí Pinós, UI
+* [Martí Pinós, UI](https://github.com/martipm1)
 
-* Miquel Gironés, QA
+* [Miquel Gironés, QA](https://github.com/SenyoraCatolica)
 
-* Laura Ripoll, Art & Audio
+* [Laura Ripoll, Art & Audio](https://github.com/laura-96)
 
-* Aleix Bueso, Design
+* [Aleix Bueso, Design](https://github.com/AleixBueso)
 
-* Ruben Sardon, Management
+* [Ruben Sardon, Management](https://github.com/cumus)
 
 
 #  Index
