@@ -54,7 +54,7 @@ ___
 * (24/04/2016) **0.6**: minimap + fog of war
 * (01/05/2016) **0.7**: all abilities of all units + all enemy buildings
 * (08/05/2016) **0.8**: enemy AI (behavior)
-* (00/00/2016) **0.9**: final game events
+* (10/05/2016) **0.9**: final game events
 * (13/05/2016) **1.0**: close the game
 
 
