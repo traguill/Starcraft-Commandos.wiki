@@ -50,7 +50,7 @@ Subsequently one or more persons will also do external playtesting to see if the
 We will classify the bugs using "reprocases". Here is a small standard template of the type of reprocase we will use with a small definition of every part:
 
 
-### * Class
+###* Class
 
 We will classify the bugs in three type of classes:
 
