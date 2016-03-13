@@ -5,8 +5,10 @@ In Starcraft Commandos you will command a elite squad of terrans formed for 10 s
 
 We will use a lot of new mechanics of other classics of strategy in PC, like Commandos: Behind Enemy Lines (1998). The enemy units will have a cone of vision, elements to distract the guards, etc. We will incorporate also new abilities for the units, like granades for marines and a new class: the engineer.
 
+***
+
 #  The Team
-This project is making for a group of college students of CITM-UPC (Terrassa, Barcelona, Spain). Our studio is SheepnDreams and is formed by:
+This project is making for a group of university students of CITM-UPC (Terrassa, Barcelona, Spain). Our studio is SheepnDreams and is formed by:
 
 * [Jordi Nunes](https://github.com/J-Nunes), Team Lead
 
@@ -22,6 +24,8 @@ This project is making for a group of college students of CITM-UPC (Terrassa, Ba
 
 * [Ruben Sardon](https://github.com/cumus), Management
 
+
+***
 
 #  Index
 * [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
