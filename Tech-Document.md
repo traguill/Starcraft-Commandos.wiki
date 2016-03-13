@@ -41,19 +41,19 @@ ___
 **Prototype**
 ___
 * (20/03/2016) **0.1**: map + camera movement
-* (00/00/0000) **0.2**: units movement + UI reacts to unit selection + pause system
-* (00/00/0000) **0.3**: combat system with enemies + static enemies + message system to show the objectives
-* (00/00/0000) **0.4**: enemy base +  units abilities 
-* (00/00/0000) **0.5**: objectives system + win/lose system   
+* (27/03/2016) **0.2**: units movement + UI reacts to unit selection + pause system
+* (03/04/2016) **0.3**: combat system with enemies + static enemies + message system to show the objectives
+* (10/04/2016) **0.4**: enemy base +  units abilities 
+* (18/04/2016) **0.5**: objectives system + win/lose system   
 
 ___
 **Alpha**
 ___
-* (00/00/0000) **0.6**: minimap + fog of war
-* (00/00/0000) **0.7**: enemy patrol + enemy unit detection
-* (00/00/0000) **0.8**: enemy AI (behavior)
-* (00/00/0000) **0.9**: ?¿
-* (00/00/0000) **1.0**:  ?¿
+* (24/04/2016) **0.6**: minimap + fog of war
+* (01/05/2016) **0.7**: enemy patrol + enemy unit detection
+* (08/05/2016) **0.8**: enemy AI (behavior)
+* (00/00/2016) **0.9**: ?¿
+* (13/05/2016) **1.0**:  ?¿
 
 
 ###Build delivery method   
