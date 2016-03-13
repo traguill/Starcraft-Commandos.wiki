@@ -1,3 +1,9 @@
 Genre, similar games, market positioning.  
+Starcraft is classic RTS released for PC in 1998. Famous for its 3 differents and balanced races (Terran, Zerg and Protoss). Starcraft became the most played RTS and Starcraft saga is famous for its massive competitive tournaments. 
+
+In late nineties it was born another mythical RTS Age of Empires (1997). Age of Empires will be the competition of Starcraft for more than 10 years, but in 2009 Ensemble Studios, developer of Age of Empires, closed, so actually Starcraft 2 is the lonely king of RTS.
+
+Until 2009 Starcraft has sold over 11 milion copies. The next year 2010 Starcraft II was released, so the sells of the first one fell down.
+
 ­Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.  
 History of the game: Original creators, versions, date of release, hardware, etc  
