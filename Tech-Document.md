@@ -41,7 +41,7 @@ This is our list of all the versions that we will release of our game with the d
 ___ 
 **Prototype**
 ___
-* (20/03/2016) **0.1**: map + camera movement
+* (20/03/2016) **0.1**: map + camera movement + layers
 * (27/03/2016) **0.2**: units movement + UI reacts to unit selection + pause system
 * (03/04/2016) **0.3**: combat system with enemies + static enemies + message system to show the objectives
 * (10/04/2016) **0.4**: enemy base + units abilities
