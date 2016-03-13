@@ -8,7 +8,7 @@ We will use a lot of new mechanics of other classics of strategy in PC, like Com
 ***
 
 #  The Team
-This project is making for a group of university students of CITM-UPC (Terrassa, Barcelona, Spain). Our studio is SheepnDreams and is formed by:
+This project is making for a group of university students of [CITM-UPC](http://www.citm.upc.edu/) (Terrassa, Barcelona, Spain). Our studio is SheepnDreams and is formed by:
 
 * [Jordi Nunes](https://github.com/J-Nunes), Team Lead
 
