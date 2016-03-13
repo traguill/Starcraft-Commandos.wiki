@@ -1,10 +1,10 @@
-1. How stabilization will happen, including your QA workflows used during pre­production,
+# 1. How stabilization will happen, including your QA workflows used during pre­production,
 alpha and beta
 
 
 
 
-**Control:**
+## **Control:**
 
 The control to detect bugs or other problems may be divided into two different types of controls or tests.
 
