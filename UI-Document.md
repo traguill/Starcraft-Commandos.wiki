@@ -13,7 +13,7 @@ We'll keep the original Main Menu and the ID user register. The rest is going to
 
 ####  In-game UI breakdown   
 In order to understand SC UI, we need to break it into smaller modules. This is the result:  
-Minimap   
+[Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
 Selected Entity Info Panel + Portrait   
 Pause Menu   
 Command Panel   
