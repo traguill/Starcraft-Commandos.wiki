@@ -17,4 +17,5 @@ In order to understand SC in-game UI, we need to break it into smaller modules. 
 [Minimap](https://github.com/traguill/Starcraft/wiki/Minimap)   
 [Unit info](https://github.com/traguill/Starcraft/wiki/Unit-Info)   
 [Pause Menu](https://github.com/traguill/Starcraft/wiki/Pause-Menu)      
-[Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel) 
+[Action Panel](https://github.com/traguill/Starcraft/wiki/Action-Panel)   
+![](https://drive.google.com/open?id=0B7rjzAfQ_DLkR2Zkb3MyZEhqaXM)
