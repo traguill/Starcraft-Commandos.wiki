@@ -20,7 +20,7 @@ The three bases are made so there are alternative ways to complete them as there
 * x1 [Ghost](https://github.com/traguill/Starcraft/wiki/Ghost)
 * x1 [Medic](https://github.com/traguill/Starcraft/wiki/Medic)
 
-## Enemy
+# Enemy
 ### Units
 * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
 * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
