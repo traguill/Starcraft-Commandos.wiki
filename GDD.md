@@ -9,22 +9,6 @@ Simply walking into the object will make the unit get it plus a cal. 50 bullet f
 
 The three bases are made so there are alternative ways to complete them as there are some shortcuts between the trees that makes the infiltration much easier but you have to play attention to the zone and unit placement and routes.
 
-
-### Small Base 1
-Anti-ghost turrets.  
-You must disable them temporaly by using the drone (PEM implosion).  
-Some enemies will go try and trigger the alarm.  
-Your team must distract them or shoot them down. 
-
-### Small Base 2
-A group of marines patrol the zone.  
-You must discover their moving patron before passing without beeing seen.  
-
-### Small Base 3
-High security with tons of marines, so ghost can't infiltrate without being seen.  
-You must snipe enemies with the ghost's new skill.  
-The rest of marines will leave in search of the ghost; you can prepare an ambush between two small hills on the map.  
-
 # Your squad
 ### New skills:
 
