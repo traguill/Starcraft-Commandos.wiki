@@ -3,8 +3,8 @@
 * [Starcraft, the original game](https://github.com/traguill/Starcraft/wiki/Starcraft,-the-original-game)
 * [GDD](https://github.com/traguill/Starcraft/wiki/GDD) 
     * **Level**
-        * Main Base
-        * Level Progress
+        * Main Base(https://github.com/traguill/Starcraft/wiki/GDD)
+        * Level Progress(https://github.com/traguill/Starcraft/wiki/GDD)
     * **Your Squad**
         * [Marine](https://github.com/traguill/Starcraft/wiki/Marine)
         * [Firebat](https://github.com/traguill/Starcraft/wiki/Firebat)
