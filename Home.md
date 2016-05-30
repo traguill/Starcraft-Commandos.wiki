@@ -22,7 +22,7 @@ This project is being made by group of university students of [CITM-UPC](http://
 
 * [Aleix Bueso](https://github.com/AleixBueso), Design
 
-* [Ruben Sardon](https://github.com/cumus), Management
+* [Arnald Vilella](https://github.com/Arnaldvm), Management
 
 
 ***
